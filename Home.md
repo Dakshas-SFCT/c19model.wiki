@@ -33,4 +33,4 @@ Is there a study of people recovered from covid and what kind of antibodies have
 
 3) Secure food supply to allow #stayathome
 
-So we are not focused on ventilators
+4) Having less or minimal requirement of ventilators.
